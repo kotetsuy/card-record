@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+<linearGradient id="sea" x1="0%" y1="0%" x2="75%" y2="100%"><stop stop-color="#19968b"/><stop offset="1" stop-color="#043641"/></linearGradient>
+<linearGradient id="page" x2="0%" y2="100%"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#efe9d7"/></linearGradient>
+<linearGradient id="gold" x2="0%" y2="100%"><stop stop-color="#ffe794"/><stop offset="1" stop-color="#ffb53d"/></linearGradient>
+</defs>
+<path fill="url(#sea)" d="M0 0h1024v1024H0z"/>
+<g transform="rotate(-12 470 435)">
+<rect x="153" y="199" width="646" height="448" rx="75" fill="#71dfc3"/>
+<rect x="153" y="277" width="646" height="88" fill="#08464b"/>
+</g>
+<rect x="171" y="355" width="680" height="478" rx="82" fill="#073d44"/>
+<rect x="171" y="334" width="680" height="478" rx="82" fill="url(#page)"/>
+<path stroke="#0c6161" stroke-width="40" stroke-linecap="round" d="M304 313v71m133-71v71m133-71v71m133-71v71M279 525h286M279 635h146"/>
+<circle cx="720" cy="690" r="172" fill="#ce8629"/>
+<circle cx="720" cy="678" r="172" fill="url(#gold)"/>
+<path stroke="#09464b" stroke-width="47" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M632 678l61 62 118-129"/>
+</svg>
